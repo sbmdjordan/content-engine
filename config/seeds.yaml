@@ -1,0 +1,170 @@
+# Seeds for the content engine, organised by the channel's 12-topic list
+# (Growth 1-6, Operations 7-8, Industry & context 9-11, Underlying craft 12).
+# Each seed carries a `cluster` matching a key in config.yaml -> scoring.clusters.
+# Edit freely: cut noise, add who you watch.
+#
+# THE CHANNEL: help B2B SaaS founders grow more efficiently -
+# growth AND operations. Systems & automation is now a real SUBJECT (building internal
+# tools, automating tasks, repeatable processes), not just the method the creator uses.
+#
+# 12-topic list locked 2026-07-15 (SUPERSEDES the old 14-cluster GTM list). Sources
+# reworked + re-verified same day: every channel_id checked live via the YouTube Data API
+# (subs + last-upload), every news feed checked live via feedparser. Dropped the old
+# email-lifecycle / offer-pricing-packaging / gtm-distribution / partnerships clusters and
+# the scattered duplicate "ai-<topic>" keyword seeds. Industry & context topics carry news
+# feeds (not YouTube keywords) - that's where company/funding/interview content lives.
+
+youtube:
+  # ============================ GROWTH ============================
+
+  # -- Positioning & messaging --
+  - { type: keyword, query: "b2b saas positioning",            cluster: positioning-messaging }
+  - { type: keyword, query: "ideal customer profile framework", cluster: positioning-messaging }
+  - { type: keyword, query: "product category design",         cluster: positioning-messaging }
+  - { type: keyword, query: "brand voice and messaging",       cluster: positioning-messaging }
+
+  # -- Organic content (content marketing + social) --
+  - { type: keyword, query: "content marketing strategy",      cluster: organic-content }
+  - { type: keyword, query: "short form video strategy",       cluster: organic-content }
+  - { type: keyword, query: "linkedin content strategy",       cluster: organic-content }
+  - { type: keyword, query: "content repurposing workflow",    cluster: organic-content }
+
+  # -- SEO (incl. AI search / GEO) --
+  - { type: keyword, query: "seo strategy for saas",           cluster: seo }
+  - { type: keyword, query: "ai search optimization geo",      cluster: seo }
+  - { type: keyword, query: "technical seo audit",             cluster: seo }
+  - { type: keyword, query: "programmatic seo",                cluster: seo }
+
+  # -- Paid ads --
+  - { type: keyword, query: "google ads strategy",             cluster: paid-ads }
+  - { type: keyword, query: "meta ads strategy",               cluster: paid-ads }
+  - { type: keyword, query: "linkedin ads b2b",                cluster: paid-ads }
+  - { type: keyword, query: "youtube ads strategy",            cluster: paid-ads }
+
+  # -- Outbound & sales (cold outreach through to close) --
+  - { type: keyword, query: "cold email outreach",             cluster: outbound-sales }
+  - { type: keyword, query: "outbound sales strategy",         cluster: outbound-sales }
+  - { type: keyword, query: "sales discovery call",            cluster: outbound-sales }
+  - { type: keyword, query: "deal closing techniques",         cluster: outbound-sales }
+
+  # -- Retention & customer lifecycle --
+  - { type: keyword, query: "customer onboarding to first value", cluster: retention-lifecycle }
+  - { type: keyword, query: "reduce churn saas",               cluster: retention-lifecycle }
+  - { type: keyword, query: "net revenue retention",           cluster: retention-lifecycle }
+  - { type: keyword, query: "customer expansion strategy",     cluster: retention-lifecycle }
+
+  # ========================== OPERATIONS ==========================
+
+  # -- Systems & automation (building tools / automating / repeatable processes) --
+  - { type: keyword, query: "internal tools for startups",     cluster: systems-automation }
+  - { type: keyword, query: "workflow automation for founders", cluster: systems-automation }
+  - { type: keyword, query: "business process automation",     cluster: systems-automation }
+  - { type: keyword, query: "no-code internal tools",          cluster: systems-automation }
+
+  # -- Team structure & hiring: no keyword seeds yet (channel + news only) --
+
+  # ====================== INDUSTRY & CONTEXT ======================
+  # B2B SaaS news / Company breakdowns / Founder interviews carry NEWS feeds
+  # (see the news: section below), not YouTube keyword seeds - the engine mines
+  # education-style YouTube well but not company/funding news. Mined videos still get
+  # tagged into these topics by classify.py when their content fits.
+
+  # ======================= UNDERLYING CRAFT =======================
+
+  # -- Psychology & persuasion --
+  - { type: keyword, query: "psychology of advertising",       cluster: psychology-persuasion }
+  - { type: keyword, query: "cognitive biases in marketing",   cluster: psychology-persuasion }
+  - { type: keyword, query: "behavioral economics in advertising", cluster: psychology-persuasion }
+  - { type: keyword, query: "persuasion in copywriting",       cluster: psychology-persuasion }
+
+  # ============================ CHANNELS ============================
+  # All channel_ids verified live via the YouTube Data API 2026-07-15 (subs + last-upload).
+  # The classifier re-tags each video into its real topic by content, so a channel's tag
+  # here is just its default home.
+
+  # -- Positioning & messaging --
+  - { type: channel, channel_id: "UCucNuc_Myj4xCQN7gUXhH-g", cluster: positioning-messaging, note: "April Dunford (positioning)" }
+  - { type: channel, channel_id: "UCqnBHzXrKlXrgI7tuD6l24w", cluster: positioning-messaging, note: "Punchy / Emma Stratton (B2B messaging). Tiny channel (~200 subs) - may be filtered by min_subscribers." }
+
+  # -- Organic content --
+  - { type: channel, channel_id: "UCKU0u3VbuYn0wD3CUr-Yn6A", cluster: organic-content, note: "Adam Erhart (marketing)" }
+  - { type: channel, channel_id: "UCjNrOMGm7_ODMMBS-71xBcA", cluster: organic-content, note: "Cody Schneider (content/growth)" }
+  - { type: channel, channel_id: "UC4qA-UrRHTPe8HRNi-476Lg", cluster: organic-content, note: "Exit Five (B2B marketing)" }
+
+  # -- SEO --
+  - { type: channel, channel_id: "UCl-Zrl0QhF66lu1aGXaTbfw", cluster: seo, note: "Neil Patel (SEO)" }
+  - { type: channel, channel_id: "UCWquNQV8Y0_defMKnGKrFOQ", cluster: seo, note: "Ahrefs (SEO, official)" }
+  - { type: channel, channel_id: "UCOOJMCKqwalD1HEKAObvMpA", cluster: seo, note: "Crawling Mondays / Aleyda Solis (international SEO + AI search)" }
+  - { type: channel, channel_id: "UCs26XZBwrSZLiTEH8wcoVXw", cluster: seo, note: "Moz (SEO, official)" }
+
+  # -- Paid ads --
+  - { type: channel, channel_id: "UC5Dv8i_vH5M9rB3HOZDCkng", cluster: paid-ads, note: "Ben Heath (Meta ads)" }
+  - { type: channel, channel_id: "UCi8d6hEiYU6n-VY17RCP_iQ", cluster: paid-ads, note: "B2Linked / AJ Wilcox (LinkedIn ads)" }
+  - { type: channel, channel_id: "UCpO6jQoNGVVclUKNa1_HrEA", cluster: paid-ads, note: "Aleric Heck / AdOutreach (YouTube ads)" }
+  - { type: channel, channel_id: "UCM5zqsEMX2RE7zFiDounniw", cluster: paid-ads, note: "Jyll Saskin Gales (Google Ads, ex-Google)" }
+  - { type: channel, channel_id: "UCaB1dzAwsxDp6vWqaH7ZNLg", cluster: paid-ads, note: "D2C Diaries (paid ads + creative strategy)" }
+
+  # -- Outbound & sales --
+  - { type: channel, channel_id: "UC6ef5yDFz7gm8rARwX3HaDw", cluster: outbound-sales, note: "Eric Nowoslawski (cold email / lead gen)" }
+  - { type: channel, channel_id: "UC5TQ0_ORokxOHLcybp1QlNA", cluster: outbound-sales, note: "Lead Gen Jay (outbound)" }
+  - { type: channel, channel_id: "UCQ5mWx_XYGRbpcV8zjGhorg", cluster: outbound-sales, note: "Jeremy Miner (sales)" }
+  - { type: channel, channel_id: "UCku-dqryeYBuzh_0xVKPExw", cluster: outbound-sales, note: "30 Min to President's Club (sales)" }
+  - { type: channel, channel_id: "UCUyDOdBWhC1MCxEjC46d-zw", cluster: outbound-sales, note: "Alex Hormozi (offers / sales / marketing)" }
+  - { type: channel, channel_id: "UCzpl_gT1bVB1iNZl9yQbWuA", cluster: outbound-sales, note: "Sharran Srivatsaa (sales / business growth)" }
+
+  # -- Retention & customer lifecycle --
+  - { type: channel, channel_id: "UCOvVnqR-SdONw6rAGANhtVQ", cluster: retention-lifecycle, note: "Gainsight (customer success, official)" }
+
+  # -- Systems & automation --
+  - { type: channel, channel_id: "UCU0RB5iVFW3LbmshiC_Kf-Q", cluster: systems-automation, note: "No Code MBA (building internal tools / no-code apps)" }
+  - { type: channel, channel_id: "UC4ylXhymUTdH6frTS0RE3TQ", cluster: systems-automation, note: "Retool (internal tools, official)" }
+  - { type: channel, channel_id: "UCbo-KbSjJDG6JWQ_MTZ_rNA", cluster: systems-automation, note: "Nick Saraev (task automation - Make/n8n)" }
+  - { type: channel, channel_id: "UCiGWNa6QK6CiKPvv5-YPv8g", cluster: systems-automation, note: "Sabrina Ramonov (practical AI/automation for business)" }
+  - { type: channel, channel_id: "UCHkzp52CldSPZqU5T49mOnA", cluster: systems-automation, note: "Mark Kashef (AI agents / automation)" }
+  - { type: channel, channel_id: "UCEvsxF4Z12vwpwDUaU02yiA", cluster: systems-automation, note: "Zapier (automation, official)" }
+
+  # -- Team structure & hiring --
+  - { type: channel, channel_id: "UCxCcu9pet4dljrBLf8R5nwA", cluster: team-hiring, note: "Leila Hormozi (operations / management / team building)" }
+
+  # -- Psychology & persuasion --
+  - { type: channel, channel_id: "UCKwfjt_7PU5N_2fTfHemXXg", cluster: psychology-persuasion, note: "Sarah Levinger (psychology-based creative strategy)" }
+  - { type: channel, channel_id: "UCXPHdbsV1dntZ88omECy62A", cluster: psychology-persuasion, note: "Roger Dooley (neuromarketing)" }
+
+# ============================== NEWS / RSS ==============================
+# All feeds verified live + fresh via feedparser 2026-07-15 unless marked (carried over).
+# NewsSource keeps only recent items, so a feed that goes quiet just contributes nothing.
+news:
+  # -- Positioning & messaging --
+  - { feed_url: "https://www.productmarketingalliance.com/feed/",  cluster: positioning-messaging }  # Product Marketing Alliance
+  # -- Organic content --
+  - { feed_url: "https://blog.hubspot.com/marketing/rss.xml",      cluster: organic-content }         # HubSpot (carried over)
+  - { feed_url: "https://fullfunnel.substack.com/feed",            cluster: organic-content }         # Full-Funnel B2B Marketing (Andrei Zinkevich)
+  # -- SEO --
+  - { feed_url: "https://www.searchenginejournal.com/feed/",       cluster: seo }                     # Search Engine Journal (carried over)
+  - { feed_url: "https://ahrefs.com/blog/feed/",                   cluster: seo }                     # Ahrefs blog (carried over)
+  # -- Paid ads --
+  - { feed_url: "https://www.wordstream.com/blog/rss",             cluster: paid-ads }                # Wordstream (carried over)
+  - { feed_url: "https://www.ppchero.com/feed/",                   cluster: paid-ads }                # PPC Hero (carried over)
+  - { feed_url: "https://www.jonloomer.com/feed/",                 cluster: paid-ads }                # Jon Loomer (Meta ads)
+  # -- Outbound & sales --
+  - { feed_url: "https://www.saleshacker.com/feed/",               cluster: outbound-sales }          # SalesHacker (carried over)
+  - { feed_url: "https://www.cognism.com/blog/rss.xml",            cluster: outbound-sales }          # Cognism (carried over)
+  # -- Retention & customer lifecycle --
+  - { feed_url: "https://www.elenaverna.com/feed",                 cluster: retention-lifecycle }     # Elena Verna (carried over)
+  - { feed_url: "https://www.gainsight.com/feed/",                 cluster: retention-lifecycle }     # Gainsight
+  # -- Systems & automation --
+  - { feed_url: "https://zapier.com/blog/feeds/latest/",           cluster: systems-automation }      # Zapier blog
+  - { feed_url: "https://www.bensbites.com/feed",                  cluster: systems-automation }      # Ben's Bites (AI tool/model news - awareness, not a content topic of its own)
+  # -- Team structure & hiring --
+  - { feed_url: "https://www.lennysnewsletter.com/feed",           cluster: team-hiring }             # Lenny's Newsletter (product/ops/hiring)
+  # -- Industry & context: B2B SaaS news --
+  - { feed_url: "https://martech.org/feed/",                       cluster: industry-news }           # Martech.org
+  - { feed_url: "https://www.adexchanger.com/feed/",               cluster: industry-news }           # AdExchanger (adtech/martech)
+  - { feed_url: "https://digiday.com/feed/",                       cluster: industry-news }           # Digiday (marketing/media industry)
+  - { feed_url: "https://news.crunchbase.com/feed/",               cluster: industry-news }           # Crunchbase News (funding)
+  # -- Industry & context: Company breakdowns / growth stories --
+  - { feed_url: "https://www.saastr.com/feed/",                    cluster: company-breakdowns }      # SaaStr (SaaS founder/growth)
+  - { feed_url: "https://www.news.aakashg.com/feed",               cluster: company-breakdowns }      # Product Growth (Aakash Gupta)
+  # -- Underlying craft: Psychology & persuasion --
+  - { feed_url: "https://behavioralscientist.org/feed/",           cluster: psychology-persuasion }   # Behavioral Scientist
+  # Founder interviews: no reliable RSS feed found (podcast/YouTube-native) - left unseeded on purpose.

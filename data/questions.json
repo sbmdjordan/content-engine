@@ -1,0 +1,364 @@
+{
+  "questions": [
+    {
+      "question": "How do I position my SaaS product when 20 similar tools already exist?",
+      "cluster": "positioning-messaging",
+      "source": "seed",
+      "fingerprint": "a73efe330a17c2ced3786f62f3fc4892",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I write a homepage a founder gets in five seconds?",
+      "cluster": "positioning-messaging",
+      "source": "seed",
+      "fingerprint": "02a86e5e13058f5c6965a975d8ae5515",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "Do I create a new category or fit into one buyers already search for?",
+      "cluster": "positioning-messaging",
+      "source": "seed",
+      "fingerprint": "7922300bb549311e811fdd4e3d105a69",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I define an ICP tight enough to sell to but big enough to grow into?",
+      "cluster": "positioning-messaging",
+      "source": "seed",
+      "fingerprint": "51f4f11cad9d0688ed36b920c1e712d1",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I stay differentiated when competitors copy my features in months?",
+      "cluster": "positioning-messaging",
+      "source": "seed",
+      "fingerprint": "1c3dfa94e7d602278ceb6efb76b307fb",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "What content actually drives pipeline for a SaaS startup, not just views?",
+      "cluster": "organic-content",
+      "source": "seed",
+      "fingerprint": "600d239e29e1b3445394037c0156cbbe",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I build a founder presence on LinkedIn without it eating my week?",
+      "cluster": "organic-content",
+      "source": "seed",
+      "fingerprint": "5bafd2a6d766670f20fd27fdc982d788",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I turn one long video into a week of content everywhere else?",
+      "cluster": "organic-content",
+      "source": "seed",
+      "fingerprint": "5ff29463f2e8700f9484de5dc8169877",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "YouTube or LinkedIn first for an early SaaS startup?",
+      "cluster": "organic-content",
+      "source": "seed",
+      "fingerprint": "d1017a352acc143b163311bba75dd278",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I make content when I'm the only one who can speak to the product?",
+      "cluster": "organic-content",
+      "source": "seed",
+      "fingerprint": "cda41b0bb858c9a942809fb31389ab5d",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I rank a new SaaS site when incumbents own every keyword?",
+      "cluster": "seo",
+      "source": "seed",
+      "fingerprint": "7ef570bbf078df94a2510a534c6c83b5",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I get my product cited in ChatGPT and other AI answers?",
+      "cluster": "seo",
+      "source": "seed",
+      "fingerprint": "8599592f41dfed05131053d066d43a6b",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "Is programmatic SEO worth it with a tiny content team?",
+      "cluster": "seo",
+      "source": "seed",
+      "fingerprint": "76400df7048229c12df6372475422334",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "Which SEO work moves signups, not just traffic?",
+      "cluster": "seo",
+      "source": "seed",
+      "fingerprint": "36f88d39887a8c76d5f645511c9669a1",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How long until SEO pays off, and what do I do in the meantime?",
+      "cluster": "seo",
+      "source": "seed",
+      "fingerprint": "28951347177c5bd081c3cbe084fec2a2",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "Which ad channel should a SaaS startup start with on a small budget?",
+      "cluster": "paid-ads",
+      "source": "seed",
+      "fingerprint": "12783fa10806ee372717385399f68525",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I make LinkedIn ads profitable when clicks cost so much?",
+      "cluster": "paid-ads",
+      "source": "seed",
+      "fingerprint": "8953af9d079c13abce35885dda3941f4",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "What ad creative actually works for B2B software?",
+      "cluster": "paid-ads",
+      "source": "seed",
+      "fingerprint": "067612f484282e256348583e01d170dd",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I measure ad ROI when the sales cycle runs months?",
+      "cluster": "paid-ads",
+      "source": "seed",
+      "fingerprint": "9126b794412586696863fbd19c2c250f",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "When is it just too early to run paid ads at all?",
+      "cluster": "paid-ads",
+      "source": "seed",
+      "fingerprint": "6b1019c224dc48f56ca887cd71f6e3d1",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I write cold emails martech buyers actually reply to?",
+      "cluster": "outbound-sales",
+      "source": "seed",
+      "fingerprint": "767c8db7d1f5fa97fccf1533be391cc2",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I book meetings without an SDR team?",
+      "cluster": "outbound-sales",
+      "source": "seed",
+      "fingerprint": "7c9656ad8368c86532ed5442633bbcae",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "What does a strong discovery call look like for a technical product?",
+      "cluster": "outbound-sales",
+      "source": "seed",
+      "fingerprint": "e7b0539f5f3402c44b31abc91cb1ac26",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I stop deals stalling after the demo?",
+      "cluster": "outbound-sales",
+      "source": "seed",
+      "fingerprint": "900c1f7986720aefd9040eb5822a0e4e",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I build a repeatable outbound system as a solo founder?",
+      "cluster": "outbound-sales",
+      "source": "seed",
+      "fingerprint": "b716def3505772ae78f2c21fa2fab106",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I get users to first value fast in a complex tool?",
+      "cluster": "retention-lifecycle",
+      "source": "seed",
+      "fingerprint": "7a05dc9e59922dd91c6360b5126eaab4",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "What churn signals should I catch early, and how?",
+      "cluster": "retention-lifecycle",
+      "source": "seed",
+      "fingerprint": "c47703ef260382a6b989a4b23bed1066",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I expand revenue from existing customers without a CS team?",
+      "cluster": "retention-lifecycle",
+      "source": "seed",
+      "fingerprint": "6f66e1756bf4846eff7e4bcb6890c5d5",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "What onboarding actually reduces churn vs just looking polished?",
+      "cluster": "retention-lifecycle",
+      "source": "seed",
+      "fingerprint": "2adcec730b8704593f8b050ae7944669",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I tell which customers are about to leave?",
+      "cluster": "retention-lifecycle",
+      "source": "seed",
+      "fingerprint": "4cfe49f5502f230bd5bc5c47348c28b9",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "What should a founder automate first to stop being the bottleneck?",
+      "cluster": "systems-automation",
+      "source": "seed",
+      "fingerprint": "7edf1f98d393471ecb7b5ecc2e0f555a",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I build internal tools without a dev team?",
+      "cluster": "systems-automation",
+      "source": "seed",
+      "fingerprint": "ff8125949197777bf38a91d66b782860",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "Which parts of marketing and sales can AI actually run reliably?",
+      "cluster": "systems-automation",
+      "source": "seed",
+      "fingerprint": "a7dfc39d1625187a572d060a156aae1a",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I turn a messy manual process into a repeatable system?",
+      "cluster": "systems-automation",
+      "source": "seed",
+      "fingerprint": "92d83f9a206c9109a0131c1835f27699",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "What's the right stack to automate ops at an early stage?",
+      "cluster": "systems-automation",
+      "source": "seed",
+      "fingerprint": "b61912c48d4ed4a8a47812f86e73c28f",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "When should a founder make their first marketing or sales hire?",
+      "cluster": "team-hiring",
+      "source": "seed",
+      "fingerprint": "7655171731c7112bdd411803d2c97c4f",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "Contractor or employee for early growth roles?",
+      "cluster": "team-hiring",
+      "source": "seed",
+      "fingerprint": "2c33e36db697c2ffc8c0b53213bd671d",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I structure a small team so I'm not in every decision?",
+      "cluster": "team-hiring",
+      "source": "seed",
+      "fingerprint": "f0793c44d4965d12cfab3dbbb6de7dde",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "Which roles do I hire before I can afford a full team?",
+      "cluster": "team-hiring",
+      "source": "seed",
+      "fingerprint": "475f4cd506f098c2b22f9ae5685036cd",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I delegate growth work without losing quality?",
+      "cluster": "team-hiring",
+      "source": "seed",
+      "fingerprint": "32e1f06ffd6987881df6c26a5571e2b1",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "Which psychological principles most lift ad and landing-page conversion?",
+      "cluster": "psychology-persuasion",
+      "source": "seed",
+      "fingerprint": "a7f93bfc087176ea79963477f3a16dcd",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I use cognitive biases in marketing without being manipulative?",
+      "cluster": "psychology-persuasion",
+      "source": "seed",
+      "fingerprint": "02223fb1f7f0dbb3c112d8eb32fe0534",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "Why do people actually buy software, beyond the feature list?",
+      "cluster": "psychology-persuasion",
+      "source": "seed",
+      "fingerprint": "c4c76e1027fa779bc6c2615030b8b763",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "How do I write copy that shifts belief, not just informs?",
+      "cluster": "psychology-persuasion",
+      "source": "seed",
+      "fingerprint": "c4b84c36e2e11303f49f1e86e37b1959",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    },
+    {
+      "question": "What makes a message memorable enough to act on?",
+      "cluster": "psychology-persuasion",
+      "source": "seed",
+      "fingerprint": "50cfe5ddcb3e2be1d1090367fe6eeac7",
+      "status": "new",
+      "first_seen": "2026-07-15"
+    }
+  ]
+}

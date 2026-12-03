@@ -1,0 +1,409 @@
+youtube:
+- type: keyword
+  query: content marketing strategy
+  cluster: organic-content
+- type: keyword
+  query: short form content strategy
+  cluster: organic-content
+- type: keyword
+  query: youtube content strategy
+  cluster: organic-content
+- type: keyword
+  query: social media marketing strategy
+  cluster: organic-content
+- type: keyword
+  query: ai content creation
+  cluster: organic-content
+- type: keyword
+  query: ai video editing tools
+  cluster: organic-content
+- type: keyword
+  query: content for lead generation
+  cluster: organic-content
+- type: channel
+  channel_id: UCKU0u3VbuYn0wD3CUr-Yn6A
+  cluster: organic-content
+  note: Adam Erhart (marketing)
+- type: channel
+  channel_id: UCrB7UFnkosBjAhOg3a9NdWw
+  cluster: organic-content
+  note: Grace Leung (AI for marketers)
+- type: channel
+  channel_id: UCjNrOMGm7_ODMMBS-71xBcA
+  cluster: organic-content
+  note: Cody Schneider (content/growth)
+- type: channel
+  channel_id: UCaAx1xeTgF3rs4rBPDq6-Kw
+  cluster: organic-content
+  note: HubSpot
+- type: channel
+  channel_id: UCGtXqPiNV8YC0GMUzY-EUFg
+  cluster: organic-content
+  note: Marketing Against the Grain
+- type: channel
+  channel_id: UC4qA-UrRHTPe8HRNi-476Lg
+  cluster: organic-content
+  note: Exit Five (B2B marketing)
+- type: keyword
+  query: google ads tutorial 2026
+  cluster: paid-ads
+- type: keyword
+  query: meta ads strategy 2026
+  cluster: paid-ads
+- type: keyword
+  query: b2b linkedin ads
+  cluster: paid-ads
+- type: keyword
+  query: ai ad creative generation
+  cluster: paid-ads
+- type: keyword
+  query: seo strategy 2026
+  cluster: seo
+- type: keyword
+  query: technical seo for saas
+  cluster: seo
+- type: keyword
+  query: how to rank in ai search
+  cluster: seo
+- type: keyword
+  query: programmatic seo
+  cluster: seo
+- type: keyword
+  query: ai tools for seo
+  cluster: seo
+- type: channel
+  channel_id: UCl-Zrl0QhF66lu1aGXaTbfw
+  cluster: seo
+  note: Neil Patel (SEO)
+- type: keyword
+  query: brand messaging strategy
+  cluster: positioning-messaging
+- type: keyword
+  query: startup branding
+  cluster: positioning-messaging
+- type: keyword
+  query: value proposition messaging
+  cluster: positioning-messaging
+- type: keyword
+  query: product positioning
+  cluster: positioning-messaging
+- type: keyword
+  query: b2b positioning
+  cluster: positioning-messaging
+- type: keyword
+  query: category design
+  cluster: positioning-messaging
+- type: keyword
+  query: ai brand messaging
+  cluster: positioning-messaging
+- type: channel
+  channel_id: UCucNuc_Myj4xCQN7gUXhH-g
+  cluster: positioning-messaging
+  note: April Dunford (positioning)
+- type: keyword
+  query: outbound sales system
+  cluster: outbound-sales
+- type: keyword
+  query: cold email
+  cluster: outbound-sales
+- type: keyword
+  query: appointment setting
+  cluster: outbound-sales
+- type: keyword
+  query: ai cold email personalization
+  cluster: outbound-sales
+- type: channel
+  channel_id: UC6ef5yDFz7gm8rARwX3HaDw
+  cluster: outbound-sales
+  note: Eric Nowoslawski (cold email / lead gen)
+- type: channel
+  channel_id: UC5TQ0_ORokxOHLcybp1QlNA
+  cluster: outbound-sales
+  note: Lead Gen Jay
+- type: keyword
+  query: b2b sales process
+  cluster: outbound-sales
+- type: keyword
+  query: sales discovery call
+  cluster: outbound-sales
+- type: keyword
+  query: ai sales coaching tools
+  cluster: outbound-sales
+- type: channel
+  channel_id: UCQ5mWx_XYGRbpcV8zjGhorg
+  cluster: outbound-sales
+  note: Jeremy Miner (sales)
+- type: channel
+  channel_id: UCku-dqryeYBuzh_0xVKPExw
+  cluster: outbound-sales
+  note: 30 Min to President's Club
+- type: keyword
+  query: customer onboarding saas
+  cluster: retention-lifecycle
+- type: keyword
+  query: user onboarding best practices
+  cluster: retention-lifecycle
+- type: keyword
+  query: ai customer onboarding
+  cluster: retention-lifecycle
+- type: keyword
+  query: reduce churn saas
+  cluster: retention-lifecycle
+- type: keyword
+  query: customer retention strategy
+  cluster: retention-lifecycle
+- type: keyword
+  query: customer success management
+  cluster: retention-lifecycle
+- type: keyword
+  query: ai customer success tools
+  cluster: retention-lifecycle
+- type: keyword
+  query: ai agents for marketing
+  cluster: systems-automation
+- type: keyword
+  query: marketing automation
+  cluster: systems-automation
+- type: keyword
+  query: ai sales automation
+  cluster: systems-automation
+- type: channel
+  channel_id: UCmNAkARqTFvNoyxmFhKTS9Q
+  cluster: systems-automation
+  note: Rick Mulready (AI for marketers - strongest fit)
+- type: channel
+  channel_id: UCiGWNa6QK6CiKPvv5-YPv8g
+  cluster: systems-automation
+  note: Sabrina Ramonov (AI prompts/automation for biz owners)
+- type: channel
+  channel_id: UCHhYXsLBEVVnbvsq57n1MTQ
+  cluster: systems-automation
+  note: The AI Advantage (practical AI workflows)
+- type: channel
+  channel_id: UChpleBmo18P08aKCIgti38g
+  cluster: systems-automation
+  note: Matt Wolfe (AI tools/news - broad)
+- type: channel
+  channel_id: UCbo-KbSjJDG6JWQ_MTZ_rNA
+  cluster: systems-automation
+  note: Nick Saraev (automation - watch)
+- type: keyword
+  query: psychology of advertising
+  cluster: psychology-persuasion
+- type: keyword
+  query: consumer psychology marketing
+  cluster: psychology-persuasion
+- type: keyword
+  query: behavioral economics marketing
+  cluster: psychology-persuasion
+- type: keyword
+  query: persuasion principles marketing
+  cluster: psychology-persuasion
+- type: channel
+  channel_id: UCKwfjt_7PU5N_2fTfHemXXg
+  cluster: psychology-persuasion
+  note: Sarah Levinger (Tether Insights - psychology-based creative strategy). Added
+    2026-07-09; verified via yt-dlp.
+- type: keyword
+  query: email marketing automation
+  cluster: systems-automation
+- type: keyword
+  query: email list building
+  cluster: organic-content
+- type: keyword
+  query: newsletter growth strategy
+  cluster: organic-content
+- type: keyword
+  query: ai email marketing tools
+  cluster: systems-automation
+- type: keyword
+  query: saas pricing strategy
+  cluster: positioning-messaging
+- type: keyword
+  query: value based pricing
+  cluster: positioning-messaging
+- type: keyword
+  query: how to price your product
+  cluster: positioning-messaging
+- type: keyword
+  query: ai pricing strategy saas
+  cluster: positioning-messaging
+- type: channel
+  channel_id: UCwOILzAcxK5CM2M7oRBuWSg
+  cluster: industry-news
+  note: SaaStr (Jason Lemkin)
+- type: channel
+  channel_id: UC6WQpg2OxjHSpYRHnsM90bw
+  cluster: industry-news
+  note: Mostly Growth (Kyle Poyar - PLG/pricing)
+- type: keyword
+  query: go to market strategy
+  cluster: industry-news
+- type: keyword
+  query: founder led growth
+  cluster: founder-interviews
+- type: keyword
+  query: b2b lead generation
+  cluster: outbound-sales
+- type: keyword
+  query: content distribution strategy
+  cluster: organic-content
+- type: keyword
+  query: ai go to market strategy
+  cluster: systems-automation
+- type: channel
+  channel_id: UCA-mWX9CvCTVFWRMb9bKc9w
+  cluster: team-hiring
+  note: Dan Martell (SaaS founder)
+- type: channel
+  channel_id: UC6t1O76G0jYXOAoYCm153dA
+  cluster: founder-interviews
+  note: Lenny Rachitsky (growth)
+- type: channel
+  channel_id: UCJ8QoJbZy_zXSdtSwoYYs6g
+  cluster: industry-news
+  note: Pavilion (GTM leaders community)
+- type: keyword
+  query: b2b partnerships strategy
+  cluster: industry-news
+- type: keyword
+  query: partnership marketing
+  cluster: organic-content
+- type: keyword
+  query: channel partnerships
+  cluster: industry-news
+news:
+- feed_url: https://www.marketingaiinstitute.com/blog/rss.xml
+  cluster: systems-automation
+- feed_url: https://blog.hubspot.com/marketing/rss.xml
+  cluster: organic-content
+- feed_url: https://www.searchenginejournal.com/feed/
+  cluster: seo
+- feed_url: https://ahrefs.com/blog/feed/
+  cluster: seo
+- feed_url: https://www.wordstream.com/blog/rss
+  cluster: paid-ads
+- feed_url: https://www.ppchero.com/feed/
+  cluster: paid-ads
+- feed_url: https://www.saleshacker.com/feed/
+  cluster: outbound-sales
+- feed_url: https://www.cognism.com/blog/rss.xml
+  cluster: outbound-sales
+- feed_url: https://www.elenaverna.com/feed
+  cluster: retention-lifecycle
+- feed_url: https://www.langchain.com/blog/rss.xml
+  cluster: systems-automation
+  note: LangChain Blog - agent/RAG framework engineering posts. Added 2026-07-21,
+    RSS verified.
+- feed_url: https://hamel.dev/index.xml
+  cluster: systems-automation
+  note: Hamel Husain - independent practitioner blog on LLM evals/RAG/agents. Added
+    2026-07-21, RSS verified.
+- feed_url: https://chiefmartec.com/feed/
+  cluster: industry-news
+  note: Scott Brinker - martech industry landscape/trend analysis (source of the "peak
+    martech" 2026 report). Added 2026-07-21, RSS verified,
+    active.
+- feed_url: https://www.howtheygrow.co/feed
+  cluster: company-breakdowns
+  note: Jaryd Hermann - weekly-when-active company growth teardowns (PostHog, June,
+    etc). Added 2026-07-21, RSS verified but posts sporadically (multi-month gaps)
+    - expect a thin trickle, not weekly volume.
+- feed_url: https://www.lennysnewsletter.com/feed
+  cluster: founder-interviews
+- feed_url: https://mkt1.substack.com/feed
+  cluster: industry-news
+- feed_url: https://gtmnow.com/feed/
+  cluster: industry-news
+- feed_url: https://thegtmnewsletter.substack.com/feed
+  cluster: industry-news
+- feed_url: https://gtmstrategist.substack.com/feed
+  cluster: industry-news
+- feed_url: https://www.saastr.com/feed/
+  cluster: industry-news
+- feed_url: https://www.tomtunguz.com/index.xml
+  cluster: industry-news
+- feed_url: https://jed.substack.com/feed
+  cluster: outbound-sales
+  note: Practical Prospecting - Jed Mahrle. Previously assumed
+    email-only, but it's on Substack so has a real feed. Verified 2026-08-31 (HTTP
+    200, application/xml).
+- feed_url: https://kylepoyar.substack.com/feed
+  cluster: industry-news
+  note: Growth Unhinged - Kyle Poyar. His YouTube (Mostly Growth) was already a source;
+    the newsletter itself was previously marked email-only/can't-pull - wrong, it's
+    on Substack. Verified 2026-08-31 (HTTP 200, application/xml).
+- feed_url: https://categorypirates.substack.com/feed
+  cluster: positioning-messaging
+  note: Category Pirates - Christopher Lochhead & Eddie Yoon (category design/positioning,
+    "Play Bigger"). Added 2026-08-31 to fill this topic, which had zero fresh items
+    - verified live - posting every 1-9 days.
+- feed_url: https://commoncog.com/feed
+  cluster: company-breakdowns
+  note: Commoncog - Cedric Chin. Real-world business/operator case studies and decision-making.
+    Added 2026-08-31 to fill this topic, which had zero fresh items - verified live
+    - posting every 5-40 days.
+- feed_url: https://behavioralscientist.org/feed
+  cluster: psychology-persuasion
+  note: Behavioral Scientist - independent behavioral-science publication. Added 2026-08-31
+    (this topic was down to 1 YouTube channel only) - verified live - posting every
+    2-6 weeks.
+- feed_url: https://churnkey.co/blog/rss.xml
+  cluster: retention-lifecycle
+  note: Churnkey blog - churn/cancellation-flow SaaS company. Added 2026-08-31 (this
+    topic had 1 fresh item total) - verified live - posting every 3-4 months, real
+    substantive posts.
+- feed_url: https://baremetrics.com/blog/rss.xml
+  cluster: retention-lifecycle
+  note: Baremetrics blog - SaaS subscription-metrics company (churn/MRR/LTV). Added
+    2026-08-31, same reason as Churnkey above - verified live - posting every ~3 months.
+- feed_url: https://marketingops.com/feed
+  cluster: team-hiring
+  note: MarketingOps.com (MOps Alliance) - marketing-ops community/publication. Added
+    2026-08-31 (this topic had only 1 YouTube channel, Dan Martell) - verified live
+    - posting every few weeks.
+manual:
+- url: https://www.anthropic.com/engineering
+  cluster: systems-automation
+  note: Anthropic Engineering blog - agent/tool-use/eval posts, no RSS. Added 2026-07-21,
+    checked (page tag + common feed paths, nothing found).
+- url: https://manus.im/blog
+  cluster: systems-automation
+  note: Manus blog - the Manus agent team, e.g. "Context Engineering for AI Agents".
+    No RSS. Added 2026-07-21, checked.
+- url: https://www.llamaindex.ai/blog
+  cluster: systems-automation
+  note: LlamaIndex blog - RAG engineering. No RSS. Added 2026-07-21, checked.
+- url: https://review.firstround.com
+  cluster: company-breakdowns
+  note: First Round Review - the real "Firsthand" founder/company pieces. Has a feed,
+    but it only carries their glossary pages, not these articles, so it's tracked
+    here instead. Added 2026-07-21, checked.
+- url: https://themartechweekly.com
+  cluster: industry-news
+  note: Martech Weekly. Blocked automated fetch (403) - couldn't confirm content quality
+    or feed status either way. Added 2026-07-21, unverified, check by hand.
+- url: https://thedecisionlab.com
+  cluster: psychology-persuasion
+  note: The Decision Lab - consumer psychology/behavioural science reference site.
+    No RSS. Added 2026-07-21, checked.
+- url: https://openviewpartners.com/2023-saas-benchmarks-report/
+  cluster: industry-news
+  note: OpenView annual SaaS Benchmarks Report - real VC-published benchmark data,
+    but a static report not a blog, and doesn't map cleanly to a topic (pricing/packaging
+    isn't tracked since the 2026-07-15 rework). Filed under industry-news as the closest
+    fit. Added 2026-07-21.
+- url: https://www.reforge.com/case-studies
+  cluster: company-breakdowns
+  note: Reforge case studies - real operator growth case studies, static page not
+    a feed. Added 2026-07-21, checked.
+- url: https://www.forentrepreneurs.com/category/saas-metrics/
+  cluster: retention-lifecycle
+  note: David Skok's SaaS-metrics archive (via Matrix Partners). Dormant since 2021,
+    no new posts - genuinely good historical reading, not a live source. Added 2026-07-21,
+    checked.
+- url: https://lavender.ai/blog
+  cluster: outbound-sales
+  note: Lavender - Will Allred. No RSS anywhere (checked
+    /rss.xml, /feed, /blog/feed, blog.trylavender.com - all 404 or unreachable). Added
+    2026-08-31, checked.

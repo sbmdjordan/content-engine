@@ -1,0 +1,13 @@
+yt-dlp>=2024.0.0
+notion-client==2.2.1
+python-dotenv==1.0.0
+pyyaml==6.0.1
+youtube-transcript-api>=0.6.2
+anthropic>=0.40.0
+openai>=2.0.0
+requests>=2.31.0
+feedparser>=6.0.0
+flask>=3.0.0
+Pillow>=10.0.0
+curl_cffi>=0.7.0
+gunicorn>=22.0.0

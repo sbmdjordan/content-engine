@@ -1,0 +1,36 @@
+# Render Blueprint - the Content Engine dashboard, always-on (LLM/YouTube calls can
+# run several minutes, same reasoning as the Meta Ads tool's backend).
+# Deploy: push this repo to GitHub, then Render -> New -> Blueprint -> pick this repo.
+# Requires a paid plan (Starter or above) - the free tier has no persistent disk, and
+# without one every restart/redeploy wipes data/ (all your ideas, scripts, notes).
+# Set the secret env vars (sync: false) in the Render dashboard after it creates.
+#
+# Env vars to set:
+#   ANTHROPIC_API_KEY   - Claude (Make/script steps)
+#   OPENAI_API_KEY      - ChatGPT (Study/Ideate/Organize-research steps)
+#   NOTION_TOKEN        - Notion delivery
+#   NOTION_CONTENT_DB   - Notion database id
+#   YOUTUBE_API_KEY     - topic research (YouTube Data API v3)
+#   TOOL_PASSWORD       - the shared password gating the whole app (HTTP Basic Auth)
+services:
+  - type: web
+    name: content-engine
+    runtime: docker
+    plan: starter   # required for the persistent disk below
+    disk:
+      name: content-engine-data
+      mountPath: /app/data
+      sizeGB: 1
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: NOTION_TOKEN
+        sync: false
+      - key: NOTION_CONTENT_DB
+        sync: false
+      - key: YOUTUBE_API_KEY
+        sync: false
+      - key: TOOL_PASSWORD
+        sync: false

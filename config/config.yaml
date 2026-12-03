@@ -1,0 +1,138 @@
+# Content Engine - configuration
+# Non-secret settings live here (committed). Secrets live in config/.env.
+
+run:
+  n_per_week: 1          # how many pillar packages to build per run
+  search_max: 25         # ytsearch results per keyword seed
+  channel_videos: 15     # videos pulled per channel seed
+  days_lookback: 120     # ignore videos older than this
+  seeds_per_run: 12      # keyword seeds processed per mine (rotates through the rest); creators always all
+
+scoring:
+  outlier_threshold: 6.0     # min age-adjusted outlier ratio for KEYWORD seeds (vs each video's own channel)
+  channel_outlier_threshold: 1.5  # lower bar for CREATOR (channel) seeds - their better recent videos vs their own median
+  outlier_norm_cap: 3.0      # outlier_ratio at threshold*cap maps to signal_score 1.0
+  min_views: 5000            # pre-filter before the (cost-free) outlier maths
+  min_subscribers: 1000      # ignore tiny channels (noise)
+  clusters:                  # topic -> weight. The channel's 12-topic list
+                             # (Growth 1-6, Operations 7-8, Industry & context 9-11,
+                             # Underlying craft 12), locked 2026-07-15 (SUPERSEDES the old
+                             # 14-cluster GTM list). Weight = video-worthiness bias for the
+                             # Ideas lens, not a learn-side gate. Higher = more likely to
+                             # surface as a video idea; Industry & context are study-heavier.
+    # -- Growth --
+    positioning-messaging: 0.8     # who it's for, ICP, category, differentiation, value prop, brand voice/messaging
+    organic-content: 0.9           # content marketing + social: video, short-form, LinkedIn, posting, repurposing
+    seo: 0.8                       # organic search + appearing in AI answers (AEO/GEO), technical/programmatic SEO
+    paid-ads: 0.8                  # paid advertising: Google, Meta, LinkedIn, YouTube ads, creative strategy
+    outbound-sales: 0.9            # cold outreach AND running deals to close: cold email, prospecting, discovery, qualification, closing
+    retention-lifecycle: 0.8       # onboarding to first value, keeping + expanding customers, reducing churn, customer success
+    # -- Operations --
+    systems-automation: 0.9        # building internal tools, automating tasks, repeatable processes so execution doesn't depend on the founder
+    team-hiring: 0.6               # when to hire, contractor vs employee, structuring + managing a small team
+    # -- Industry & context (study-heavier, lighter on video) --
+    industry-news: 0.5             # real B2B SaaS company news: funding, investor activity, releases
+    company-breakdowns: 0.7        # analytical breakdowns of a company's growth/product/business; how X grew from Y to Z
+    founder-interviews: 0.5        # founder-journey content and interviews, founders in their own words
+    # -- Underlying craft --
+    psychology-persuasion: 0.8     # the science of why marketing/advertising works: cognitive biases, consumer
+                                    # psychology, persuasion principles, behavioural economics applied to ads/copy/creative
+
+study:
+  examples_per_topic: 3
+  transcript_max_duration: 3600
+  mine_comments: true
+  max_comments: 50
+  comment_videos: 2          # only fetch comments for the top N examples (slow/rate-limited)
+
+images:                      # Higgsfield Soul text-to-image (the thumbnail VISUAL layer)
+  provider: higgsfield
+  width_and_height: "2048x1152"  # 16:9 (valid Soul enum); other options incl 1536x1152, 1696x960
+  soul_style_id: ""            # optional Higgsfield Soul style id (blank = model default)
+  poll_interval: 2.5
+  max_poll_seconds: 150
+  # Credentials: HF_API_KEY + HF_API_SECRET in config/.env
+
+research:                    # the DEEP pass that runs at brief time on the chosen concept
+  deep_comment_videos: 5     # mine comments across this many of the topic's own videos
+  related_videos: 4          # also search this many fresh related videos for the concept
+  related_comment_videos: 2  # ...and mine comments from this many of them
+  max_comments: 60           # comments pulled per video in the deep pass
+
+creator:
+  # How the creator presents - biases the format and build suggestions in every package.
+  strengths: >
+    The creator is at their best SHOWING something real and live: screen-share walkthroughs,
+    live builds, and demos of the actual tool or workflow on screen. Stronger at
+    show-don't-tell than at scripted talking-head pieces to camera.
+  content_types: "tutorials, frameworks, insights, opinions, case studies, customer success stories"
+  preferred_formats: "live walkthrough, screen-share tutorial, build-with-me, real demo or breakdown, over-the-shoulder build, framework on whiteboard/screen, data walkthrough"
+  avoid_formats: "pure talking-head with no screen, no visual, no demo"
+  # Notes per content type:
+  # tutorials     → build/demo something live on screen
+  # frameworks    → draw or show the model on screen; walk through each component
+  # insights      → show the data, research, or evidence on screen; no generic talking-head
+  # opinions      → show the evidence or counterargument visually; present the case
+  # case studies  → show the actual numbers, screenshots, or before/after on screen
+  # customer stories → show the outcome metrics or the system that got them there
+
+demand:
+  enabled: true              # pull real YouTube search phrases (free autocomplete) into title writing
+
+dedup:
+  topic_ttl_days: 90         # a covered topic can resurface after this many days
+
+llm:
+  provider: anthropic                       # anthropic | gemini
+  study_model: gpt-5.5                       # Study: comment/transcript INSIGHT (ChatGPT)
+  research_model: gpt-5.5                     # content-gap research: comment mining INSIGHT (ChatGPT)
+  ideate_model: gpt-5.5                       # the 5 concepts (ChatGPT)
+  organize_model: gpt-5.5                     # organise raw research into Setup/Progress/Payoff (ChatGPT)
+  make_model: claude-sonnet-4-6             # the script + packaging - WRITING (Claude; claude-opus-4-8 for max)
+  util_model: claude-haiku-4-5-20251001     # cheap mechanical: classify clusters + generate questions
+  max_output_tokens: 8000
+  temperature: 0.7
+
+rate_limit:
+  scraper_min_delay: 2.0
+  scraper_max_delay: 5.0
+  channel_delay: 3.0
+  transcript_delay_seconds: 30   # gap between transcript fetches (429 safety)
+
+sources:
+  youtube:               # proven performers (overperforming videos)
+    enabled: true
+  autocomplete:          # search demand (what people type into YouTube)
+    enabled: true
+    per_seed: 4
+  news:                  # trending now (RSS feeds in seeds.yaml)
+    enabled: true
+  comments:              # real questions/objections from the top videos
+    enabled: true
+    top_videos: 3
+
+notion:
+  database_id_env: NOTION_CONTENT_DB
+  status_default: "Idea"
+  # record_field -> Notion property name. Long fields (script, description, shorts,
+  # linkedin) are written to the page BODY instead, so they are not listed here.
+  field_mapping:
+    title: "Name"
+    status: "Status"
+    cluster: "Cluster"
+    source: "Source"
+    chosen_format: "Format"
+    angle: "Angle"
+    source_url: "Source URL"
+    outlier: "Outlier"
+    titles: "Title options"
+    thumbnail_concepts: "Thumbnail concepts"
+    saturation: "Saturation"
+    missing_angle: "Missing angle"
+    date_generated: "Generated"
+
+logging:
+  level: INFO
+  file: logs/content_engine.log
+  max_bytes: 10485760
+  backup_count: 5
